@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy · Dian</title>
+  <meta name="description" content="Privacy policy for Dian, the vocabulary widget app.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1A1614;
+      --bone: #F4EFE6;
+      --surface: var(--bone);
+      --surface-raised: #EDE7DC;
+      --text-primary: var(--ink);
+      --text-secondary: rgba(26, 22, 20, 0.6);
+      --text-tertiary: rgba(26, 22, 20, 0.38);
+      --link: rgba(26, 22, 20, 0.8);
+      --divider: rgba(26, 22, 20, 0.12);
+      --border-subtle: rgba(26, 22, 20, 0.18);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: var(--ink);
+        --surface-raised: #26211E;
+        --text-primary: var(--bone);
+        --text-secondary: rgba(244, 239, 230, 0.6);
+        --text-tertiary: rgba(244, 239, 230, 0.38);
+        --link: rgba(244, 239, 230, 0.8);
+        --divider: rgba(244, 239, 230, 0.12);
+        --border-subtle: rgba(244, 239, 230, 0.18);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--surface);
+      color: var(--text-primary);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 96px 32px 128px;
+      }
+    }
+
+    header {
+      margin-bottom: 48px;
+    }
+
+    .wordmark {
+      display: block;
+      width: 120px;
+      height: 120px;
+      border-radius: 22px;
+    }
+
+    h1 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      line-height: 1.3;
+      margin: 32px 0 12px;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.4;
+      margin: 48px 0 16px;
+      color: var(--text-primary);
+    }
+
+    h3 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 1.4;
+      margin: 32px 0 8px;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--text-primary);
+    }
+
+    ul {
+      padding-left: 24px;
+      margin: 0 0 16px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-thickness: 0.5px;
+    }
+
+    a:hover {
+      color: var(--text-primary);
+    }
+
+    hr {
+      border: none;
+      border-top: 0.5px solid var(--divider);
+      margin: 48px 0;
+    }
+
+    .last-updated {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+      font-style: italic;
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+    }
+
+    .intro {
+      margin-top: 32px;
+      margin-bottom: 32px;
+    }
+
+    .contact-email {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      margin: 16px 0 24px;
+    }
+
+    strong {
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 96px;
+      padding-top: 32px;
+      border-top: 0.5px solid var(--divider);
+      font-size: 14px;
+      color: var(--text-tertiary);
+    }
+
+    footer .wordmark {
+      width: 64px;
+      height: 64px;
+      opacity: 0.5;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" style="text-decoration: none;">
+        <img src="dian-mark.png" alt="dian" class="wordmark">
+      </a>
+    </header>
+
+    <h1>Privacy</h1>
+    <p class="last-updated">Last updated: 21 June 2026</p>
+
+    <div class="intro">
+      <p>Dian is a vocabulary widget app. It works quietly in the background of your phone, showing you words from your chosen languages. This page describes what data it touches, where that data lives, and what your options are.</p>
+
+      <p>The short version: Dian collects very little. It doesn't ask for your name, email, or any personal details. It doesn't track what you do across other apps or websites. It doesn't show advertising. It uses an anonymous identifier to remember your settings, and stores your preferences on a server so they survive between sessions.</p>
+
+      <p>If you'd like the detail, it's below.</p>
+    </div>
+
+    <hr>
+
+    <h2>What Dian collects</h2>
+
+    <h3>An anonymous identifier</h3>
+    <p>When you first open Dian, the app creates an anonymous identifier — a random string of characters that Dian uses to tell your phone apart from anyone else's. This identifier is not connected to your name, email, phone number, contacts, location, or any other personal information. Dian never asks for and never receives any of those.</p>
+
+    <h3>Your language preferences and settings</h3>
+    <p>To show you the right words, Dian stores your choices on its server:</p>
+    <ul>
+      <li>Your native language</li>
+      <li>The foreign languages you're learning (up to three)</li>
+      <li>The difficulty level you've selected</li>
+      <li>The themes you've chosen (e.g. travel, food, business)</li>
+      <li>Your subscription status (free or premium, once subscriptions exist)</li>
+      <li>The date you were last active</li>
+      <li>Your current streak count, if any</li>
+    </ul>
+    <p>These are tied to your anonymous identifier. They let your settings persist between phone restarts and let the widget show you words that match what you asked for.</p>
+
+    <h3>Data stored only on your phone</h3>
+    <p>Some things stay on your device and never leave it:</p>
+    <ul>
+      <li>The list of words you've saved for review</li>
+      <li>Your interface preferences (which languages are collapsed on the word card, for example)</li>
+      <li>Audio is generated on your phone using your device's built-in text-to-speech — no recordings are uploaded anywhere</li>
+    </ul>
+    <p>If you uninstall Dian, this local data is removed with the app.</p>
+
+    <h3>Standard platform information</h3>
+    <p>When you install Dian from the App Store, Apple may share standard information with Dian — things like the country your App Store account is in, your device model, and your iOS version. This comes through Apple's normal App Store processes. Dian also doesn't have its own analytics or crash reporting beyond what Apple provides by default to all App Store apps.</p>
+
+    <hr>
+
+    <h2>What Dian does not collect</h2>
+    <p>To be specific, Dian does <strong>not</strong> collect:</p>
+    <ul>
+      <li>Your name, email address, phone number, or any contact information</li>
+      <li>Your location, GPS, or any sense of where you are</li>
+      <li>Your contacts, photos, calendar, microphone, or camera</li>
+      <li>A list of other apps on your phone</li>
+      <li>A history of websites you visit or apps you use</li>
+      <li>Any kind of advertising identifier (no IDFA, no fingerprinting)</li>
+      <li>Information from third-party trackers or analytics services</li>
+      <li>Anything to send you marketing emails or notifications</li>
+    </ul>
+    <p>The app doesn't ask for permissions beyond what's needed to show a widget and play audio on your device.</p>
+
+    <hr>
+
+    <h2>Where your data lives</h2>
+    <p>The settings tied to your anonymous identifier are stored on Supabase, a database service hosted in Tokyo, Japan. Dian uses Supabase's standard authentication and database features. Supabase has its own <a href="https://supabase.com/privacy">privacy policy</a> describing how it handles data on behalf of services like Dian.</p>
+
+    <p>Vocabulary content (the words, definitions, translations, audio pronunciation guides) lives on the same Supabase database. This content is the same for everyone — it's not personal to you.</p>
+
+    <p>When subscriptions launch, payment processing will happen through Apple's App Store, not through Dian directly. Dian receives a subscription status from Apple's servers but never sees your payment information.</p>
+
+    <hr>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>You can use Dian without signing up for anything.</strong> There is no sign-up form. There is no email field. The anonymous identifier happens automatically and silently.</li>
+      <li><strong>You can delete all your data by uninstalling the app.</strong> Because the anonymous identifier is created fresh on each install, removing the app removes the connection to your settings on the server. Reinstalling would create a new anonymous identifier and a new set of default settings.</li>
+      <li><strong>You can request data deletion explicitly.</strong> If you ever want your anonymous identifier and its associated settings removed from the server even without uninstalling, you can write to the address below with the identifier (visible in the app's debug settings) and we'll delete it.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Children</h2>
+    <p>Dian is designed for adult language learners. It is not directed at children under 13. Dian does not knowingly collect any information from children. If you believe a child has been using Dian, please contact us so we can remove any associated data.</p>
+
+    <hr>
+
+    <h2>Changes to this policy</h2>
+    <p>When Dian adds new features that affect what data it touches — for example, the named accounts planned for a future release — this policy will be updated. The "last updated" date at the top of this page will change, and meaningful changes will be reflected in the app itself before they take effect.</p>
+
+    <hr>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy in Dian:</p>
+    <p class="contact-email"><a href="mailto:vincentwahkit@gmail.com">vincentwahkit@gmail.com</a></p>
+    <p>We aim to respond within a few days.</p>
+
+    <footer>
+      <img src="dian-mark.png" alt="dian" class="wordmark">
+    </footer>
+  </div>
+</body>
+</html>
