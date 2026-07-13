@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Your Account · Dian</title>
+  <meta name="description" content="How to delete your Dian account and associated data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1A1614;
+      --bone: #F4EFE6;
+      --surface: var(--bone);
+      --surface-raised: #EDE7DC;
+      --text-primary: var(--ink);
+      --text-secondary: rgba(26, 22, 20, 0.6);
+      --text-tertiary: rgba(26, 22, 20, 0.38);
+      --link: rgba(26, 22, 20, 0.8);
+      --divider: rgba(26, 22, 20, 0.12);
+      --border-subtle: rgba(26, 22, 20, 0.18);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: var(--ink);
+        --surface-raised: #26211E;
+        --text-primary: var(--bone);
+        --text-secondary: rgba(244, 239, 230, 0.6);
+        --text-tertiary: rgba(244, 239, 230, 0.38);
+        --link: rgba(244, 239, 230, 0.8);
+        --divider: rgba(244, 239, 230, 0.12);
+        --border-subtle: rgba(244, 239, 230, 0.18);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--surface);
+      color: var(--text-primary);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    @media (min-width: 768px) {
+      .container { padding: 96px 32px 128px; }
+    }
+
+    header { margin-bottom: 48px; }
+
+    .wordmark {
+      display: block;
+      width: 120px;
+      height: 120px;
+      border-radius: 22px;
+    }
+
+    h1 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      line-height: 1.3;
+      margin: 32px 0 12px;
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.4;
+      margin: 48px 0 16px;
+    }
+
+    p { margin: 0 0 16px; }
+
+    ul { padding-left: 24px; margin: 0 0 16px; }
+    li { margin-bottom: 6px; }
+    ol { padding-left: 24px; margin: 0 0 16px; }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-thickness: 0.5px;
+    }
+    a:hover { color: var(--text-primary); }
+
+    hr {
+      border: none;
+      border-top: 0.5px solid var(--divider);
+      margin: 48px 0;
+    }
+
+    .contact-email {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      margin: 16px 0 24px;
+    }
+
+    strong { font-weight: 500; }
+
+    footer {
+      margin-top: 96px;
+      padding-top: 32px;
+      border-top: 0.5px solid var(--divider);
+      font-size: 14px;
+      color: var(--text-tertiary);
+    }
+
+    footer .wordmark {
+      width: 64px;
+      height: 64px;
+      opacity: 0.5;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" style="text-decoration: none;">
+        <img src="dian-mark.png" alt="dian" class="wordmark">
+      </a>
+    </header>
+
+    <h1>Delete your dian account</h1>
+
+    <p>This page describes how to delete your account and data from dian, the vocabulary widget app.</p>
+
+    <hr>
+
+    <h2>If you can open the app</h2>
+    <ol>
+      <li>Open dian</li>
+      <li>Go to <strong>Settings → Account</strong></li>
+      <li>Tap <strong>Delete Account</strong> and confirm</li>
+    </ol>
+    <p>This is immediate and permanent. It removes your email address, your sign-in identity, your saved language and theme preferences, and your subscription record.</p>
+
+    <hr>
+
+    <h2>If you can't open the app, or the in-app option doesn't work</h2>
+    <p>Email us and we'll delete your account manually:</p>
+    <p class="contact-email"><a href="mailto:vincentwahkit@gmail.com">vincentwahkit@gmail.com</a></p>
+    <p>Include the email address you signed in with, or — if you use dian without signing in — the anonymous identifier shown in the app's debug settings. We aim to complete deletion requests within a few days.</p>
+
+    <hr>
+
+    <h2>What's deleted, and what isn't</h2>
+    <p>Deleting your account removes everything dian stores about you on its own servers: your account identity, email address, language and difficulty preferences, and subscription record.</p>
+    <p>Apple, Google, and RevenueCat retain their own records of any purchases you made, for as long as their own policies require (typically for financial and tax recordkeeping) — dian doesn't control or see this data, and deleting your dian account doesn't delete it. See dian's <a href="https://dian.wongsan.co">privacy policy</a> for how those services are involved.</p>
+
+    <footer>
+      <img src="dian-mark.png" alt="dian" class="wordmark">
+    </footer>
+  </div>
+</body>
+</html>
