@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support · Dian</title>
+  <meta name="description" content="Support and common questions for Dian, the vocabulary widget app.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1A1614;
+      --bone: #F4EFE6;
+      --surface: var(--bone);
+      --surface-raised: #EDE7DC;
+      --text-primary: var(--ink);
+      --text-secondary: rgba(26, 22, 20, 0.6);
+      --text-tertiary: rgba(26, 22, 20, 0.38);
+      --link: rgba(26, 22, 20, 0.8);
+      --divider: rgba(26, 22, 20, 0.12);
+      --border-subtle: rgba(26, 22, 20, 0.18);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: var(--ink);
+        --surface-raised: #26211E;
+        --text-primary: var(--bone);
+        --text-secondary: rgba(244, 239, 230, 0.6);
+        --text-tertiary: rgba(244, 239, 230, 0.38);
+        --link: rgba(244, 239, 230, 0.8);
+        --divider: rgba(244, 239, 230, 0.12);
+        --border-subtle: rgba(244, 239, 230, 0.18);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--surface);
+      color: var(--text-primary);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 96px 32px 128px;
+      }
+    }
+
+    header {
+      margin-bottom: 48px;
+    }
+
+    .wordmark {
+      display: block;
+      width: 120px;
+      height: 120px;
+      border-radius: 22px;
+    }
+
+    h1 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      line-height: 1.3;
+      margin: 32px 0 12px;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.4;
+      margin: 48px 0 16px;
+      color: var(--text-primary);
+    }
+
+    h3 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 1.4;
+      margin: 32px 0 8px;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--text-primary);
+    }
+
+    ul {
+      padding-left: 24px;
+      margin: 0 0 16px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-thickness: 0.5px;
+    }
+
+    a:hover {
+      color: var(--text-primary);
+    }
+
+    hr {
+      border: none;
+      border-top: 0.5px solid var(--divider);
+      margin: 48px 0;
+    }
+
+    .last-updated {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+      font-style: italic;
+      font-family: 'Fraunces', serif;
+      font-weight: 400;
+    }
+
+    .intro {
+      margin-top: 32px;
+      margin-bottom: 32px;
+    }
+
+    .contact-email {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      margin: 16px 0 24px;
+    }
+
+    strong {
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 96px;
+      padding-top: 32px;
+      border-top: 0.5px solid var(--divider);
+      font-size: 14px;
+      color: var(--text-tertiary);
+    }
+
+    footer .wordmark {
+      width: 64px;
+      height: 64px;
+      opacity: 0.5;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" style="text-decoration: none;">
+        <img src="dian-mark.png" alt="dian" class="wordmark">
+      </a>
+    </header>
+
+    <h1>Support</h1>
+
+    <p>Something not working, or have a question? Email <a href="mailto:vincentwahkit@gmail.com">vincentwahkit@gmail.com</a> and I'll get back to you.</p>
+
+    <hr>
+
+    <p>A few common ones:</p>
+
+    <h3>Widget not updating?</h3>
+    <p>Try removing it from your home screen and adding it again — this refreshes the cache. If that doesn't help, email me.</p>
+
+    <h3>Want to cancel your subscription?</h3>
+    <p>That's handled through your phone's app store, not through dian.</p>
+    <p>On iPhone: Settings → your name → Subscriptions.</p>
+    <p>On Android: Play Store → Payments &amp; subscriptions.</p>
+
+    <h3>Something look wrong or missing?</h3>
+    <p>I read every email — thanks for helping make dian better.</p>
+
+    <footer>
+      <img src="dian-mark.png" alt="dian" class="wordmark">
+    </footer>
+  </div>
+</body>
+</html>
