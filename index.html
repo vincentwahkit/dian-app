@@ -182,12 +182,12 @@
     </header>
 
     <h1>Privacy</h1>
-    <p class="last-updated">Last updated: 21 June 2026</p>
+    <p class="last-updated">Last updated: 16 July 2026</p>
 
     <div class="intro">
       <p>Dian is a vocabulary widget app. It works quietly in the background of your phone, showing you words from your chosen languages. This page describes what data it touches, where that data lives, and what your options are.</p>
 
-      <p>The short version: Dian collects very little. It doesn't ask for your name, email, or any personal details. It doesn't track what you do across other apps or websites. It doesn't show advertising. It uses an anonymous identifier to remember your settings, and stores your preferences on a server so they survive between sessions.</p>
+      <p>The short version: Dian works anonymously by default and never requires you to sign up. If you choose to sign in with Google or Apple — entirely optional — Dian receives your email address from that provider. Dian doesn't track what you do across other apps or websites, and it doesn't show advertising. It stores your preferences on a server, tied either to an anonymous identifier or to your signed-in account, so they survive between sessions.</p>
 
       <p>If you'd like the detail, it's below.</p>
     </div>
@@ -196,46 +196,50 @@
 
     <h2>What Dian collects</h2>
 
-    <h3>An anonymous identifier</h3>
-    <p>When you first open Dian, the app creates an anonymous identifier — a random string of characters that Dian uses to tell your phone apart from anyone else's. This identifier is not connected to your name, email, phone number, contacts, location, or any other personal information. Dian never asks for and never receives any of those.</p>
+    <h3>An anonymous identifier, by default</h3>
+    <p>When you first open Dian, the app creates an anonymous identifier — a random string of characters that Dian uses to tell your phone apart from anyone else's. On its own, this identifier is not connected to your name, email, phone number, contacts, location, or any other personal information. You are never required to sign in to use Dian.</p>
+
+    <h3>If you choose to sign in</h3>
+    <p>Signing in with <strong>Google</strong> or <strong>Apple</strong> is optional. If you do, Dian receives your email address from whichever provider you used, so it can identify your account, let your settings and any subscription follow you across devices, and let you manage or delete your account from within the app. Dian never sees or stores a password — Google and Apple handle the actual sign-in, and only confirm your identity and email address back to Dian.</p>
 
     <h3>Your language preferences and settings</h3>
-    <p>To show you the right words, Dian stores your choices on its server:</p>
+    <p>To show you the right words, Dian stores your choices on its server, tied to your anonymous identifier or your signed-in account:</p>
     <ul>
       <li>Your native language</li>
       <li>The foreign languages you're learning (up to three)</li>
       <li>The difficulty level you've selected</li>
       <li>The themes you've chosen (e.g. travel, food, business)</li>
-      <li>Your subscription status (free or premium, once subscriptions exist)</li>
+      <li>Your subscription status (free or premium)</li>
       <li>The date you were last active</li>
-      <li>Your current streak count, if any</li>
     </ul>
-    <p>These are tied to your anonymous identifier. They let your settings persist between phone restarts and let the widget show you words that match what you asked for.</p>
+    <p>These let your settings persist between phone restarts and let the widget show you words that match what you asked for.</p>
 
     <h3>Data stored only on your phone</h3>
     <p>Some things stay on your device and never leave it:</p>
     <ul>
       <li>The list of words you've saved for review</li>
       <li>Your interface preferences (which languages are collapsed on the word card, for example)</li>
-      <li>Audio is generated on your phone using your device's built-in text-to-speech — no recordings are uploaded anywhere</li>
+      <li>Downloaded pronunciation audio clips, cached locally so the widget and app can play sound without a live connection</li>
     </ul>
-    <p>If you uninstall Dian, this local data is removed with the app.</p>
+    <p>For words that don't yet have a pre-rendered pronunciation clip, and for example sentences, Dian falls back to your device's own built-in text-to-speech — that speech is generated on your phone and never uploaded anywhere.</p>
 
     <h3>Standard platform information</h3>
-    <p>When you install Dian from the App Store, Apple may share standard information with Dian — things like the country your App Store account is in, your device model, and your iOS version. This comes through Apple's normal App Store processes. Dian also doesn't have its own analytics or crash reporting beyond what Apple provides by default to all App Store apps.</p>
+    <p>When you install Dian from the App Store or Google Play, Apple or Google may share standard information with Dian — things like the country your store account is in, your device model, and your OS version. This comes through each platform's normal processes. Dian doesn't have its own analytics or crash reporting beyond what Apple or Google provides by default.</p>
 
     <hr>
 
     <h2>What Dian does not collect</h2>
     <p>To be specific, Dian does <strong>not</strong> collect:</p>
     <ul>
-      <li>Your name, email address, phone number, or any contact information</li>
+      <li>Your name or phone number</li>
+      <li>Your email address — unless you actively choose to sign in with Google or Apple</li>
       <li>Your location, GPS, or any sense of where you are</li>
       <li>Your contacts, photos, calendar, microphone, or camera</li>
       <li>A list of other apps on your phone</li>
       <li>A history of websites you visit or apps you use</li>
       <li>Any kind of advertising identifier (no IDFA, no fingerprinting)</li>
       <li>Information from third-party trackers or analytics services</li>
+      <li>Your payment card details — Apple, Google, and RevenueCat (see below) handle payment directly; Dian never sees them</li>
       <li>Anything to send you marketing emails or notifications</li>
     </ul>
     <p>The app doesn't ask for permissions beyond what's needed to show a widget and play audio on your device.</p>
@@ -243,19 +247,22 @@
     <hr>
 
     <h2>Where your data lives</h2>
-    <p>The settings tied to your anonymous identifier are stored on Supabase, a database service hosted in Tokyo, Japan. Dian uses Supabase's standard authentication and database features. Supabase has its own <a href="https://supabase.com/privacy">privacy policy</a> describing how it handles data on behalf of services like Dian.</p>
+    <p>Your settings, and your email address if you've signed in, are stored on Supabase, a database service hosted in Tokyo, Japan. Dian uses Supabase's standard authentication and database features. Supabase has its own <a href="https://supabase.com/privacy">privacy policy</a> describing how it handles data on behalf of services like Dian.</p>
 
-    <p>Vocabulary content (the words, definitions, translations, audio pronunciation guides) lives on the same Supabase database. This content is the same for everyone — it's not personal to you.</p>
+    <p>Vocabulary content (the words, definitions, translations, and pronunciation audio) lives on the same Supabase database. This content is the same for everyone — it's not personal to you.</p>
 
-    <p>When subscriptions launch, payment processing will happen through Apple's App Store, not through Dian directly. Dian receives a subscription status from Apple's servers but never sees your payment information.</p>
+    <p>If you sign in, that authentication happens directly between you and Google or Apple — Dian never handles or stores your password. See <a href="https://policies.google.com/privacy">Google's privacy policy</a> or <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> for how each of them handles sign-in.</p>
+
+    <p>Subscriptions are billed through Apple's App Store or Google Play Billing, depending on your device — Dian never sees your card details. Subscription status itself is managed through <a href="https://www.revenuecat.com/privacy/">RevenueCat</a>, a subscription-management service: RevenueCat receives your anonymous identifier or account identifier so it can tell Dian whether you have an active subscription, and it does not receive your email address or any vocabulary/learning data.</p>
 
     <hr>
 
     <h2>Your choices</h2>
     <ul>
-      <li><strong>You can use Dian without signing up for anything.</strong> There is no sign-up form. There is no email field. The anonymous identifier happens automatically and silently.</li>
-      <li><strong>You can delete all your data by uninstalling the app.</strong> Because the anonymous identifier is created fresh on each install, removing the app removes the connection to your settings on the server. Reinstalling would create a new anonymous identifier and a new set of default settings.</li>
-      <li><strong>You can request data deletion explicitly.</strong> If you ever want your anonymous identifier and its associated settings removed from the server even without uninstalling, you can write to the address below with the identifier (visible in the app's debug settings) and we'll delete it.</li>
+      <li><strong>You can use Dian without ever signing in.</strong> Everything works anonymously by default — there's no requirement to create an account or provide an email address.</li>
+      <li><strong>If you sign in, you can delete your account at any time.</strong> Settings → Account → Delete Account removes your email address, your preferences, and disconnects your subscription record.</li>
+      <li><strong>If you use Dian anonymously, you can delete your data by uninstalling the app.</strong> Because the anonymous identifier is created fresh on each install, removing the app removes the connection to your settings on the server. Reinstalling creates a new anonymous identifier and a new set of default settings.</li>
+      <li><strong>You can also request deletion by writing to us directly</strong> — useful if the in-app control doesn't cover your situation. Include the anonymous identifier (visible in the app's debug settings) or the email you signed in with, and we'll delete the associated data.</li>
     </ul>
 
     <hr>
@@ -266,7 +273,7 @@
     <hr>
 
     <h2>Changes to this policy</h2>
-    <p>When Dian adds new features that affect what data it touches — for example, the named accounts planned for a future release — this policy will be updated. The "last updated" date at the top of this page will change, and meaningful changes will be reflected in the app itself before they take effect.</p>
+    <p>When Dian adds new features that affect what data it touches, this policy will be updated — the "last updated" date at the top of this page will change, and meaningful changes will be reflected in the app itself before they take effect.</p>
 
     <hr>
 
